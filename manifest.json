@@ -2,135 +2,177 @@
   "pack": "server-home",
   "files": [
     {
-      "path": "mods/ae2omnicells-26.3-neoforge-1.1.7.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ae2omnicells-26.3-neoforge-1.1.7.jar",
-      "sha1": "7d0659771d7ee336e39e60dd50eb68ab5f98e89d",
+      "path": "mods/AdvancedAE-1.6.12-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/AdvancedAE-1.6.12-1.21.1.jar",
+      "sha1": "9358ccfa5477c7ab1c5ffab6c831e105fe46ecc3",
       "side": "both"
     },
     {
-      "path": "mods/appliedenergistics2-26.3.2-alpha.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/appliedenergistics2-26.3.2-alpha.jar",
-      "sha1": "76fa7a2b4fed12ac1e008e4e78b49ce5b3f73b58",
+      "path": "mods/ae2omnicells-1.21.1-neoforge-1.1.8.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ae2omnicells-1.21.1-neoforge-1.1.8.jar",
+      "sha1": "505c7de1987c6c102eb78489b850e18c0cb2aaa1",
       "side": "both"
     },
     {
-      "path": "mods/balm-neoforge-26.3-26.3.0.3.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/balm-neoforge-26.3-26.3.0.3.jar",
-      "sha1": "a42f20df25844e8cbf198d43f9b21fc0ed91344d",
+      "path": "mods/appliede-1.0.8-beta.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/appliede-1.0.8-beta.jar",
+      "sha1": "86e302e0d2ee039b74590d13caf50d9636957cfc",
       "side": "both"
     },
     {
-      "path": "mods/BetterAECables-26.3-0.1.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/BetterAECables-26.3-0.1.0.jar",
-      "sha1": "2ddb0ff4601cda584342e741cb2fe61084376d05",
+      "path": "mods/appliedenergistics2-19.2.20.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/appliedenergistics2-19.2.20.jar",
+      "sha1": "6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28",
       "side": "both"
     },
     {
-      "path": "mods/car-neoforge-1.0.51+26.3.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/car-neoforge-1.0.51%2B26.3.jar",
-      "sha1": "d0faa61da6f9138e7012fc9822745dbc6577378f",
+      "path": "mods/AppliedFlux-1.21-2.2.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/AppliedFlux-1.21-2.2.1-neoforge.jar",
+      "sha1": "15c50ac89edb8ea1cea697ee48ea5f6ac618f138",
       "side": "both"
     },
     {
-      "path": "mods/cookingforblockheads-neoforge-26.3-26.3.0.3.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/cookingforblockheads-neoforge-26.3-26.3.0.3.jar",
-      "sha1": "c90a6024740ffcd70c7474a63e7aa323e40b9ef4",
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/architectury-13.0.12-neoforge.jar",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
       "side": "both"
     },
     {
-      "path": "mods/CrazyAE2Cables-26.3-1.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/CrazyAE2Cables-26.3-1.0.jar",
-      "sha1": "adfa3eb9ae229967455b7dbe56f3bfefbfe74ccf",
+      "path": "mods/create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/create-1.21.1-6.0.10.jar",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
       "side": "both"
     },
     {
-      "path": "mods/create-adapted-26.3-1.31-public-external-assets.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/create-adapted-26.3-1.31-public-external-assets.jar",
-      "sha1": "2562159b77c61329f31c99f77feb96eaa3c56287",
+      "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "sha1": "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
       "side": "both"
     },
     {
-      "path": "mods/dreamdisplays-neoforge-26.3-1.10.9.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/dreamdisplays-neoforge-26.3-1.10.9.jar",
-      "sha1": "5ac768478746e0c594e81ed4b1607b1f734e1aa4",
+      "path": "mods/create_crystal_industry-1.0.15.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/create_crystal_industry-1.0.15.jar",
+      "sha1": "e912baf0d9e29869890e5e6a69c5068cd89e5504",
       "side": "both"
     },
     {
-      "path": "mods/dreamtvs-neoforge-26.3-0.10.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/dreamtvs-neoforge-26.3-0.10.0.jar",
-      "sha1": "47003293579dbf0ece9da2d27ddca7c1bca99639",
+      "path": "mods/enderio-8.2.15-beta.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/enderio-8.2.15-beta.jar",
+      "sha1": "4a1e75fa24a68132c75a4a505aaed03c2650f9cd",
       "side": "both"
     },
     {
-      "path": "mods/EnderStorage-26.3-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/EnderStorage-26.3-1.0.0.jar",
-      "sha1": "393ae3ae3676a3bcbc2be5187f618cc812bea387",
+      "path": "mods/ExtendedAE-1.21-2.2.44-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ExtendedAE-1.21-2.2.44-neoforge.jar",
+      "sha1": "485283ea4dfa3b202f2ebd753df01a0f844799a3",
       "side": "both"
     },
     {
-      "path": "mods/guideme-26.3.7-alpha.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/guideme-26.3.7-alpha.jar",
-      "sha1": "ce305981c7cb5fc79fe2fe7e75bf95d360646abe",
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
       "side": "both"
     },
     {
-      "path": "mods/Jade-mc26.3-NeoForge-26.3.5.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Jade-mc26.3-NeoForge-26.3.5.jar",
-      "sha1": "add5199928930724adbe6f9dfaaf646bd1027294",
+      "path": "mods/Glodium-1.21-2.2-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Glodium-1.21-2.2-neoforge.jar",
+      "sha1": "9f61a3162665ad0b37f6f268339ac98097af1a87",
       "side": "both"
     },
     {
-      "path": "mods/mcw-furniture-3.4.2-mc26.3neoforge.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/mcw-furniture-3.4.2-mc26.3neoforge.jar",
-      "sha1": "f8aed8896b25c9fcd205aa22663ca3383c03b56d",
+      "path": "mods/guideme-21.1.22.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/guideme-21.1.22.jar",
+      "sha1": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e",
       "side": "both"
     },
     {
-      "path": "mods/Mekanism-Engineer-Edition-26.3-Alpha-4.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Mekanism-Engineer-Edition-26.3-Alpha-4.jar",
-      "sha1": "c0937545b058122fa8184ac34a95287cb39d6544",
+      "path": "mods/ironchest-1.21-neoforge-16.0.7.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ironchest-1.21-neoforge-16.0.7.jar",
+      "sha1": "7064b4ea349f37d95a6448c3179dc0a2cad0c162",
       "side": "both"
     },
     {
-      "path": "mods/more_sweet_treats-1.0.0-for-neoforge-26.3.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/more_sweet_treats-1.0.0-for-neoforge-26.3.jar",
-      "sha1": "5e3ddd6cfeaa851d467c8e22e1bb2fa6e49e7bed",
+      "path": "mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+      "sha1": "9a40f949ec9794cdef79bdabb61a12a918613194",
       "side": "both"
     },
     {
-      "path": "mods/RepellingTorch-26.3-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/RepellingTorch-26.3-1.1.0.jar",
-      "sha1": "487c9617f9f3939e7546d41af4b6a3132845a1e2",
+      "path": "mods/Jade-1.21.1-NeoForge-15.11.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Jade-1.21.1-NeoForge-15.11.0.jar",
+      "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
       "side": "both"
     },
     {
-      "path": "mods/SimpleUpdatesChecker-26.1.2-1.0.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/SimpleUpdatesChecker-26.1.2-1.0.jar",
-      "sha1": "92ca2092a375ac0913f6572e76608c8bfdeb4de5",
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
       "side": "both"
     },
     {
-      "path": "mods/sodium-neoforge-0.9.3-beta.5+mc26.3.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/sodium-neoforge-0.9.3-beta.5%2Bmc26.3.jar",
-      "sha1": "bf3860fda533ae409116f3303c139cd91cb77fa3",
+      "path": "mods/Mekanism-1.21.1-10.7.20.86.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Mekanism-1.21.1-10.7.20.86.jar",
+      "sha1": "31b576663b23fd42173eae2bb1a934d928d8adac",
       "side": "both"
     },
     {
-      "path": "mods/StorageDrawers-neoforge-26.3.0.2.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/StorageDrawers-neoforge-26.3.0.2.jar",
-      "sha1": "ef7d05519921fe68a4225e8a0d61b460c674f286",
+      "path": "mods/MekanismGenerators-1.21.1-10.7.20.86.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/MekanismGenerators-1.21.1-10.7.20.86.jar",
+      "sha1": "9ebbbbee7cba304cb50ab6f249ad173fc3ba8921",
       "side": "both"
     },
     {
-      "path": "mods/worldedit-mod-7.4.6.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/worldedit-mod-7.4.6.jar",
-      "sha1": "8f7962199ec8b3fef214b7f81c07fcf2d1eac28f",
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "sha1": "1253984011719f6b2f34836b68c0fd0bfbba96dd",
       "side": "both"
     },
     {
-      "path": "mods/xaerominimap-neoforge-26.3-26.6.2.jar",
-      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/xaerominimap-neoforge-26.3-26.6.2.jar",
-      "sha1": "4972839ac5bd327336792fc407296f0d28e62c9c",
+      "path": "mods/pipez-neoforge-1.21.1-1.2.31.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/pipez-neoforge-1.21.1-1.2.31.jar",
+      "sha1": "a5671f7e8d38dfc092ace4091250e8f9e1245e1e",
+      "side": "both"
+    },
+    {
+      "path": "mods/Platform-neoforge-1.21.1-1.4.2.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/Platform-neoforge-1.21.1-1.4.2.jar",
+      "sha1": "38947983b65b08bffdcbbc347949a7bc5c6426e1",
+      "side": "both"
+    },
+    {
+      "path": "mods/powergrid-mc1.21.1-0.6.2.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/powergrid-mc1.21.1-0.6.2.jar",
+      "sha1": "e09452dac8202e31f282149d45c49dcdb218bd54",
+      "side": "both"
+    },
+    {
+      "path": "mods/ProjectE-1.21.1-PE1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ProjectE-1.21.1-PE1.1.0.jar",
+      "sha1": "24fb5997727453a15e956522761a3f586e646c2a",
+      "side": "both"
+    },
+    {
+      "path": "mods/projectexpansion-1.21.1-2.0.3.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/projectexpansion-1.21.1-2.0.3.jar",
+      "sha1": "61fddbb7625f282d1419c6268a787bffa267b191",
+      "side": "both"
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.7.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/sable-neoforge-1.21.1-2.0.7.jar",
+      "sha1": "862dac46490b223a6fa1b3034a4689161a02a44c",
+      "side": "both"
+    },
+    {
+      "path": "mods/tfmg-1.21.1-1.3.3a-community.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/tfmg-1.21.1-1.3.3a-community.jar",
+      "sha1": "05869fc36732f40c1a23770208b0b7cb649373a6",
+      "side": "both"
+    },
+    {
+      "path": "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "sha1": "12871e5330f8b33df7740a975047fc9a584d0387",
       "side": "both"
     }
   ]
