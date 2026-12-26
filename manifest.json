@@ -38,6 +38,30 @@
       "side": "both"
     },
     {
+      "path": "mods/buildprint-neoforge-0.5.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/buildprint-neoforge-0.5.0-1.21.1.jar",
+      "sha1": "e72005d48271b3249561fc4e150e0fd9ca3f1f41",
+      "side": "client"
+    },
+    {
+      "path": "mods/carryon-neoforge-1.21.1-2.2.8.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/carryon-neoforge-1.21.1-2.2.8.jar",
+      "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+      "side": "both"
+    },
+    {
+      "path": "mods/compressed_water_wheels-neoforge-1.21.1-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/compressed_water_wheels-neoforge-1.21.1-1.1.0.jar",
+      "sha1": "83f765016888d4c4751d87fceda87a610dca11b0",
+      "side": "both"
+    },
+    {
+      "path": "mods/CrazyAE2Cables-1.21.1-v1.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/CrazyAE2Cables-1.21.1-v1.0.jar",
+      "sha1": "4d5a01b31a610717fbe5227415256dd492747046",
+      "side": "both"
+    },
+    {
       "path": "mods/create-1.21.1-6.0.10.jar",
       "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/create-1.21.1-6.0.10.jar",
       "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
@@ -66,6 +90,12 @@
       "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ExtendedAE-1.21-2.2.44-neoforge.jar",
       "sha1": "485283ea4dfa3b202f2ebd753df01a0f844799a3",
       "side": "both"
+    },
+    {
+      "path": "mods/fullbright-1.21.x-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/fullbright-1.21.x-neoforge.jar",
+      "sha1": "2127f477e88796ad7602ed5726896adf90e8a2f5",
+      "side": "client"
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -131,7 +161,7 @@
       "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
-      "side": "both"
+      "side": "client"
     },
     {
       "path": "mods/pipez-neoforge-1.21.1-1.2.31.jar",
@@ -164,9 +194,21 @@
       "side": "both"
     },
     {
+      "path": "mods/ProjectE_Integration-1.21.1-8.4.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/ProjectE_Integration-1.21.1-8.4.0.jar",
+      "sha1": "e1ca149ab9e60c9731ed5c514f8c6c33e13a6064",
+      "side": "both"
+    },
+    {
       "path": "mods/sable-neoforge-1.21.1-2.0.7.jar",
       "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/sable-neoforge-1.21.1-2.0.7.jar",
       "sha1": "862dac46490b223a6fa1b3034a4689161a02a44c",
+      "side": "both"
+    },
+    {
+      "path": "mods/SimpleUpdatesChecker-1.21.1-1.0.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/SimpleUpdatesChecker-1.21.1-1.0.jar",
+      "sha1": "f11e6c7ae8544e223e6c2ddd1e18b21529e2ad65",
       "side": "both"
     },
     {
