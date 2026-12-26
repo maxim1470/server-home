@@ -128,6 +128,12 @@
       "side": "both"
     },
     {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+      "side": "both"
+    },
+    {
       "path": "mods/pipez-neoforge-1.21.1-1.2.31.jar",
       "url": "https://raw.githubusercontent.com/maxim1470/server-home/main/mods/pipez-neoforge-1.21.1-1.2.31.jar",
       "sha1": "a5671f7e8d38dfc092ace4091250e8f9e1245e1e",
